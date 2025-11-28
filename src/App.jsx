@@ -22,6 +22,7 @@ function App() {
     borderTop: "1px solid #eee",
   };
 
+<<<<<<< HEAD
   const inputStyle = {
     display: "block",
     width: "100%",
@@ -46,6 +47,23 @@ function App() {
     fontWeight: 600,
     cursor: "pointer",
     marginTop: "0.5rem",
+=======
+  const eventCardStyle = {
+    padding: "0.75rem 1rem",
+    borderRadius: "8px",
+    border: "1px solid #e5e5e5",
+    marginBottom: "0.75rem",
+  };
+
+  const badgeStyle = {
+    display: "inline-block",
+    padding: "0.2rem 0.6rem",
+    borderRadius: "999px",
+    fontSize: "0.75rem",
+    backgroundColor: "#e0f2fe",
+    color: "#1d4ed8",
+    marginLeft: "0.5rem",
+>>>>>>> FutureEvent
   };
 
   return (
@@ -58,6 +76,7 @@ function App() {
         </p>
 
         <div style={sectionStyle}>
+<<<<<<< HEAD
           <h2>Course Registration</h2>
           <p>Students can register for courses using this form.</p>
 
@@ -86,6 +105,28 @@ function App() {
               Register Course
             </button>
           </form>
+=======
+          <h2>Event Calendar</h2>
+          <p>Students can view upcoming academic events.</p>
+
+          <div style={eventCardStyle}>
+            <strong>Orientation Program</strong>
+            <span style={badgeStyle}>01 Dec</span>
+            <p>Welcome session for first-year students.</p>
+          </div>
+
+          <div style={eventCardStyle}>
+            <strong>Mid-Semester Exams</strong>
+            <span style={badgeStyle}>15 Dec</span>
+            <p>Mid-term examination week.</p>
+          </div>
+
+          <div style={eventCardStyle}>
+            <strong>Technical Symposium</strong>
+            <span style={badgeStyle}>05 Jan</span>
+            <p>Department technical fest with project demos and competitions.</p>
+          </div>
+>>>>>>> FutureEvent
         </div>
       </div>
     </div>
