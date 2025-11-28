@@ -8,7 +8,7 @@ function App() {
   };
 
   const cardStyle = {
-    maxWidth: "800px",
+    maxWidth: "900px",
     margin: "0 auto",
     backgroundColor: "#ffffff",
     padding: "2rem",
@@ -16,24 +16,60 @@ function App() {
     boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
   };
 
-  const titleStyle = {
-    marginBottom: "0.5rem",
+  const sectionStyle = {
+    marginTop: "2rem",
+    paddingTop: "1.5rem",
+    borderTop: "1px solid #eee",
   };
 
-  const subtitleStyle = {
-    marginBottom: "1.5rem",
-    color: "#555",
+  const eventCardStyle = {
+    padding: "0.75rem 1rem",
+    borderRadius: "8px",
+    border: "1px solid #e5e5e5",
+    marginBottom: "0.75rem",
+  };
+
+  const badgeStyle = {
+    display: "inline-block",
+    padding: "0.2rem 0.6rem",
+    borderRadius: "999px",
+    fontSize: "0.75rem",
+    backgroundColor: "#e0f2fe",
+    color: "#1d4ed8",
+    marginLeft: "0.5rem",
   };
 
   return (
     <div style={pageStyle}>
       <div style={cardStyle}>
-        <h1 style={titleStyle}>Student Portal</h1>
-        <p style={subtitleStyle}>
-          This project is used to practice future branching and merge conflict resolution.
+        <h1>Student Portal</h1>
+        <p>
+          Future features: Course Registration and Event Calendar will be merged from
+          separate branches.
         </p>
 
-        <p>Currently, no features are implemented on the main branch.</p>
+        <div style={sectionStyle}>
+          <h2>Event Calendar</h2>
+          <p>Students can view upcoming academic events.</p>
+
+          <div style={eventCardStyle}>
+            <strong>Orientation Program</strong>
+            <span style={badgeStyle}>01 Dec</span>
+            <p>Welcome session for first-year students.</p>
+          </div>
+
+          <div style={eventCardStyle}>
+            <strong>Mid-Semester Exams</strong>
+            <span style={badgeStyle}>15 Dec</span>
+            <p>Mid-term examination week.</p>
+          </div>
+
+          <div style={eventCardStyle}>
+            <strong>Technical Symposium</strong>
+            <span style={badgeStyle}>05 Jan</span>
+            <p>Department technical fest with project demos and competitions.</p>
+          </div>
+        </div>
       </div>
     </div>
   );
